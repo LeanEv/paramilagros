@@ -1,0 +1,116 @@
+body {
+  margin: 0;
+  font-family: 'Cinzel', 'Poppins', sans-serif;
+  background: #0a0a0a;
+  color: #e4e4e4;
+  overflow-x: hidden;
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at center, rgba(0,0,0,0) 0%, rgba(0,0,0,0.8) 100%);
+  pointer-events: none;
+}
+
+.container {
+  text-align: center;
+  padding: 40px;
+  max-width: 900px;
+  margin: auto;
+}
+
+h1 {
+  font-size: 2.5em;
+  color: #b30030;
+  text-shadow: 0 0 15px #b30030;
+  margin-bottom: 20px;
+}
+
+.intro {
+  font-size: 1.1em;
+  line-height: 1.6;
+  color: #ccc;
+  margin-bottom: 40px;
+}
+
+.frases h2, .galeria h2 {
+  color: #b30030;
+  text-shadow: 0 0 10px #b30030;
+  margin-top: 50px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  margin: 15px 0;
+  background: rgba(255, 255, 255, 0.05);
+  border-left: 3px solid #b30030;
+  padding: 15px 25px;
+  border-radius: 8px;
+  transition: 0.3s ease;
+}
+
+li:hover {
+  background: rgba(179, 0, 48, 0.2);
+  transform: scale(1.03);
+}
+
+.galeria .fotos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.galeria img {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 2px solid #b30030;
+  box-shadow: 0 0 15px rgba(179, 0, 48, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.galeria img:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 25px rgba(179, 0, 48, 0.6);
+}
+
+footer {
+  margin-top: 50px;
+  color: #777;
+  font-size: 0.9em;
+  letter-spacing: 1px;
+}
+
+/* 💀 Corazones góticos animados */
+.heart {
+  position: fixed;
+  width: 20px;
+  height: 20px;
+  background: #b30030;
+  clip-path: polygon(50% 0%, 61% 19%, 82% 19%, 91% 38%, 91% 59%, 75% 84%, 50% 100%, 25% 84%, 9% 59%, 9% 38%, 18% 19%, 39% 19%);
+  animation: fall 5s linear infinite;
+  opacity: 0.7;
+  z-index: 9999;
+}
+
+@keyframes fall {
+  0% {
+    transform: translateY(-10%) scale(0.8);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(110vh) scale(1);
+    opacity: 0;
+  }
+}
